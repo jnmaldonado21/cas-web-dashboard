@@ -1,97 +1,97 @@
 {
-  "lastUpdated": "2026-12-06T13:14:51.645Z",
+  "lastUpdated": "2026-12-08T13:14:47.192Z",
   "reportPeriod": {
     "days": 60,
-    "startDate": "2026-10-07",
-    "endDate": "2026-12-06",
-    "startISO": "2026-10-07T12:14:30.240Z",
-    "endISO": "2026-12-06T13:14:30.240Z",
-    "label": "Oct 7, 2026 ? Dec 6, 2026"
+    "startDate": "2026-10-09",
+    "endDate": "2026-12-08",
+    "startISO": "2026-10-09T12:14:33.081Z",
+    "endISO": "2026-12-08T13:14:33.081Z",
+    "label": "Oct 9, 2026 ? Dec 8, 2026"
   },
   "college": "College of Arts & Sciences",
   "domain": "artsci.tamu.edu",
   "ga4": {
     "sessions": {
-      "value": "919.5k",
-      "raw": 919548
+      "value": "927.6k",
+      "raw": 927638
     },
     "newUsers": {
-      "value": "692.3k",
-      "raw": 692338
+      "value": "693.8k",
+      "raw": 693838
     },
     "engagementRate": {
-      "value": "27%",
-      "raw": 27
+      "value": "26%",
+      "raw": 26
     },
     "avgDuration": {
-      "value": "1:58",
-      "raw": 118
+      "value": "1:56",
+      "raw": 116
     },
     "pageViews": {
-      "value": "1836.7k",
-      "raw": 1836696
+      "value": "1835.3k",
+      "raw": 1835311
     },
     "bounceRate": {
-      "value": "73%",
-      "raw": 73
+      "value": "74%",
+      "raw": 74
     },
     "admissionsVisits": {
-      "value": "30.8k",
-      "raw": 30772
+      "value": "30.7k",
+      "raw": 30746
     },
     "topPages": [
       {
         "path": "/sociology/index.html",
-        "views": 115983
+        "views": 120504
       },
       {
         "path": "/history/index.html",
-        "views": 82323
+        "views": 89617
       },
       {
         "path": "/english/index.html",
-        "views": 67077
-      },
-      {
-        "path": "/geology-geophysics/index.html",
-        "views": 58308
+        "views": 70825
       },
       {
         "path": "/global-lang-cultures/index.html",
-        "views": 48107
+        "views": 58266
+      },
+      {
+        "path": "/geology-geophysics/index.html",
+        "views": 51004
       }
     ],
     "monthlyTrend": {
       "buckets": [
         {
-          "sessions": 150605,
-          "newUsers": 118429,
+          "sessions": 133585,
+          "newUsers": 104784,
+          "bounceRate": 75
+        },
+        {
+          "sessions": 119353,
+          "newUsers": 76692,
+          "bounceRate": 55
+        },
+        {
+          "sessions": 165828,
+          "newUsers": 134430,
           "bounceRate": 78
         },
         {
-          "sessions": 108529,
-          "newUsers": 66433,
+          "sessions": 173387,
+          "newUsers": 119385,
           "bounceRate": 64
         },
         {
-          "sessions": 168469,
-          "newUsers": 133172,
-          "bounceRate": 70
+          "sessions": 138294,
+          "newUsers": 111082,
+          "bounceRate": 77
         },
         {
-          "sessions": 160181,
-          "newUsers": 113521,
-          "bounceRate": 67
-        },
-        {
-          "sessions": 154658,
-          "newUsers": 121175,
-          "bounceRate": 74
-        },
-        {
-          "sessions": 149381,
-          "newUsers": 121028,
-          "bounceRate": 81
+          "sessions": 163695,
+          "newUsers": 134679,
+          "bounceRate": 82
         }
       ],
       "labels": [
@@ -107,145 +107,145 @@
       {
         "name": "Sociology",
         "path": "/sociology/",
-        "sessions": 116874,
-        "newUsers": 113249,
-        "avgDuration": 146,
+        "sessions": 121231,
+        "newUsers": 117774,
+        "avgDuration": 149,
         "bounceRate": 36
       },
       {
         "name": "History",
         "path": "/history/",
-        "sessions": 83383,
-        "newUsers": 79162,
-        "avgDuration": 149,
+        "sessions": 90565,
+        "newUsers": 86464,
+        "avgDuration": 150,
         "bounceRate": 37
-      },
-      {
-        "name": "Geology & Geophysics",
-        "path": "/geology-geophysics/",
-        "sessions": 63553,
-        "newUsers": 53375,
-        "avgDuration": 120,
-        "bounceRate": 31
       },
       {
         "name": "English",
         "path": "/english/",
-        "sessions": 63383,
-        "newUsers": 54008,
-        "avgDuration": 204,
+        "sessions": 63704,
+        "newUsers": 53888,
+        "avgDuration": 203,
         "bounceRate": 26
       },
       {
         "name": "Mathematics",
         "path": "/mathematics/",
-        "sessions": 62906,
-        "newUsers": 15012,
-        "avgDuration": 144,
-        "bounceRate": 28
-      },
-      {
-        "name": "Chemistry",
-        "path": "/chemistry/",
-        "sessions": 52138,
-        "newUsers": 13589,
-        "avgDuration": 165,
-        "bounceRate": 25
+        "sessions": 62187,
+        "newUsers": 14792,
+        "avgDuration": 147,
+        "bounceRate": 27
       },
       {
         "name": "Global Languages & Cultures",
         "path": "/global-lang-cultures/",
-        "sessions": 51873,
-        "newUsers": 45683,
-        "avgDuration": 99,
+        "sessions": 61828,
+        "newUsers": 55849,
+        "avgDuration": 100,
         "bounceRate": 24
+      },
+      {
+        "name": "Geology & Geophysics",
+        "path": "/geology-geophysics/",
+        "sessions": 56289,
+        "newUsers": 45969,
+        "avgDuration": 109,
+        "bounceRate": 31
+      },
+      {
+        "name": "Chemistry",
+        "path": "/chemistry/",
+        "sessions": 51510,
+        "newUsers": 13136,
+        "avgDuration": 163,
+        "bounceRate": 25
       },
       {
         "name": "Psychological & Brain Sciences",
         "path": "/psychological-brain-sciences/",
-        "sessions": 44098,
-        "newUsers": 9268,
-        "avgDuration": 185,
+        "sessions": 43018,
+        "newUsers": 8975,
+        "avgDuration": 182,
         "bounceRate": 24
       },
       {
         "name": "Biology",
         "path": "/biology/",
-        "sessions": 40749,
-        "newUsers": 9089,
-        "avgDuration": 158,
-        "bounceRate": 24
-      },
-      {
-        "name": "Geography",
-        "path": "/geography/",
-        "sessions": 32457,
-        "newUsers": 23863,
-        "avgDuration": 194,
-        "bounceRate": 31
+        "sessions": 40098,
+        "newUsers": 8893,
+        "avgDuration": 155,
+        "bounceRate": 25
       },
       {
         "name": "Economics",
         "path": "/economics/",
-        "sessions": 30608,
-        "newUsers": 14029,
+        "sessions": 30124,
+        "newUsers": 13588,
         "avgDuration": 198,
         "bounceRate": 26
       },
       {
+        "name": "Geography",
+        "path": "/geography/",
+        "sessions": 29141,
+        "newUsers": 20956,
+        "avgDuration": 201,
+        "bounceRate": 31
+      },
+      {
         "name": "Communication & Journalism",
         "path": "/comm-journalism/",
-        "sessions": 27640,
-        "newUsers": 15149,
-        "avgDuration": 126,
+        "sessions": 25817,
+        "newUsers": 13593,
+        "avgDuration": 127,
         "bounceRate": 23
       },
       {
         "name": "Physics & Astronomy",
         "path": "/physics-astronomy/",
-        "sessions": 19153,
-        "newUsers": 7406,
-        "avgDuration": 103,
+        "sessions": 19194,
+        "newUsers": 7429,
+        "avgDuration": 108,
         "bounceRate": 21
       },
       {
         "name": "Atmospheric Sciences",
         "path": "/atmos-science/",
-        "sessions": 18026,
-        "newUsers": 12322,
-        "avgDuration": 108,
+        "sessions": 16791,
+        "newUsers": 11187,
+        "avgDuration": 109,
         "bounceRate": 33
       },
       {
         "name": "Statistics",
         "path": "/statistics/",
-        "sessions": 13656,
-        "newUsers": 4368,
+        "sessions": 13591,
+        "newUsers": 4312,
         "avgDuration": 178,
         "bounceRate": 25
       },
       {
         "name": "Oceanography",
         "path": "/oceanography/",
-        "sessions": 13643,
-        "newUsers": 8530,
-        "avgDuration": 175,
-        "bounceRate": 32
+        "sessions": 12649,
+        "newUsers": 7850,
+        "avgDuration": 182,
+        "bounceRate": 31
       },
       {
         "name": "Anthropology",
         "path": "/anthropology/",
-        "sessions": 11914,
-        "newUsers": 7440,
-        "avgDuration": 135,
-        "bounceRate": 28
+        "sessions": 12640,
+        "newUsers": 8205,
+        "avgDuration": 137,
+        "bounceRate": 29
       },
       {
         "name": "Philosophy",
         "path": "/philosophy/",
-        "sessions": 6487,
-        "newUsers": 2353,
-        "avgDuration": 117,
+        "sessions": 6396,
+        "newUsers": 2316,
+        "avgDuration": 115,
         "bounceRate": 28
       }
     ],
@@ -256,76 +256,76 @@
       ],
       "departments": {
         "Anthropology": [
-          6321,
-          4959
+          6544,
+          5356
         ],
         "Atmospheric Sciences": [
-          9311,
-          7971
+          7944,
+          8109
         ],
         "Biology": [
-          16569,
-          19426
+          15250,
+          19066
         ],
         "Chemistry": [
-          21898,
-          23291
+          20631,
+          23022
         ],
         "Communication & Journalism": [
-          16981,
-          8650
+          15153,
+          8505
         ],
         "Economics": [
-          12955,
-          15134
+          12452,
+          15278
         ],
         "English": [
-          30998,
-          30391
+          28840,
+          32477
         ],
         "Geography": [
-          16673,
-          13462
+          13541,
+          13717
         ],
         "Geology & Geophysics": [
-          31780,
-          27023
+          23934,
+          27788
         ],
         "Global Languages & Cultures": [
-          13722,
-          37475
+          15875,
+          45534
         ],
         "History": [
-          27186,
-          56236
+          30473,
+          60038
         ],
         "Mathematics": [
-          34892,
-          24695
+          34076,
+          25115
         ],
         "Oceanography": [
-          6591,
-          5982
+          5964,
+          5933
         ],
         "Philosophy": [
-          3514,
-          3217
+          3451,
+          3209
         ],
         "Physics & Astronomy": [
-          8212,
-          8630
+          8045,
+          9001
         ],
         "Psychological & Brain Sciences": [
-          21095,
-          22560
+          20454,
+          22745
         ],
         "Sociology": [
-          36608,
-          78326
+          41073,
+          79571
         ],
         "Statistics": [
-          5176,
-          7592
+          5106,
+          7576
         ]
       }
     }
@@ -361,8 +361,8 @@
       "raw": 82
     },
     "brokenLinks": {
-      "value": "1383",
-      "raw": 1383
+      "value": "1358",
+      "raw": 1358
     },
     "qualityIssues": {
       "value": "42",
@@ -371,12 +371,12 @@
   },
   "freshdesk": {
     "ticketVolume": {
-      "value": "220",
-      "raw": 220
+      "value": "224",
+      "raw": 224
     },
     "resolutionRate": {
-      "value": "87%",
-      "raw": 87
+      "value": "85%",
+      "raw": 85
     },
     "avgResponseTime": {
       "value": "18.5h",
@@ -389,7 +389,7 @@
     "deptBreakdown": [
       {
         "name": "Other / Unclassified",
-        "count": 200
+        "count": 204
       },
       {
         "name": "Chemistry",
@@ -426,40 +426,40 @@
     ],
     "ticketTrend": [
       {
-        "label": "Oct 11",
-        "count": 18
-      },
-      {
-        "label": "Oct 18",
-        "count": 22
-      },
-      {
-        "label": "Oct 25",
-        "count": 37
-      },
-      {
-        "label": "Nov 1",
-        "count": 22
-      },
-      {
-        "label": "Nov 8",
-        "count": 13
-      },
-      {
-        "label": "Nov 15",
+        "label": "Oct 13",
         "count": 17
       },
       {
-        "label": "Nov 22",
-        "count": 26
+        "label": "Oct 20",
+        "count": 20
       },
       {
-        "label": "Nov 29",
-        "count": 14
+        "label": "Oct 27",
+        "count": 38
       },
       {
-        "label": "Dec 6",
-        "count": 19
+        "label": "Nov 3",
+        "count": 20
+      },
+      {
+        "label": "Nov 10",
+        "count": 15
+      },
+      {
+        "label": "Nov 17",
+        "count": 16
+      },
+      {
+        "label": "Nov 24",
+        "count": 28
+      },
+      {
+        "label": "Dec 1",
+        "count": 9
+      },
+      {
+        "label": "Dec 8",
+        "count": 24
       }
     ]
   },
@@ -468,8 +468,8 @@
     "hasData": true,
     "dataWindow": "Last 3 days (API limit)",
     "totalSessions": {
-      "value": "254.3k",
-      "raw": 254281
+      "value": "177.7k",
+      "raw": 177687
     },
     "uniqueUsers": {
       "value": "?",
@@ -481,11 +481,11 @@
     },
     "deadClicks": {
       "value": "6.8k",
-      "raw": 6804
+      "raw": 6766
     },
     "deadClickRate": {
-      "value": "3%",
-      "raw": 3
+      "value": "4%",
+      "raw": 4
     },
     "rageClicks": {
       "value": "?",
@@ -496,13 +496,13 @@
       "raw": 0
     },
     "pageViews": {
-      "value": "2.3k",
-      "raw": 2299
+      "value": "2.2k",
+      "raw": 2172
     },
     "topPages": [],
     "rawData": [
       {
-        "sessionsCount": 3,
+        "sessionsCount": 2,
         "sessionsWithMetricPercentage": 0,
         "sessionsWithoutMetricPercentage": 100,
         "pagesViews": 0,
@@ -511,18 +511,18 @@
         "Device": "Mobile"
       },
       {
-        "sessionsCount": 1138,
-        "sessionsWithMetricPercentage": 7.03,
-        "sessionsWithoutMetricPercentage": 92.97,
-        "pagesViews": 86,
-        "subTotal": 213,
+        "sessionsCount": 1025,
+        "sessionsWithMetricPercentage": 7.9,
+        "sessionsWithoutMetricPercentage": 92.1,
+        "pagesViews": 97,
+        "subTotal": 155,
         "Browser": "ChromeMobile",
         "Device": "Mobile"
       },
       {
-        "sessionsCount": 2,
-        "sessionsWithMetricPercentage": 50,
-        "sessionsWithoutMetricPercentage": 50,
+        "sessionsCount": 5,
+        "sessionsWithMetricPercentage": 20,
+        "sessionsWithoutMetricPercentage": 80,
         "pagesViews": 1,
         "subTotal": 2,
         "Browser": "Edge",
@@ -534,13 +534,13 @@
     "error": "Search Console site list HTTP 403: Google Search Console API has not been used in project 855574159699 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/searchconsole.googleapis.com/overview?project=855574159699 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
   },
   "siteSearch": {
-    "totalSearches": 3559,
-    "uniqueTerms": 2171,
+    "totalSearches": 3507,
+    "uniqueTerms": 2138,
     "topics": [
       {
         "id": "courses",
         "label": "Courses and exams",
-        "count": 435,
+        "count": 443,
         "topTerms": [
           "math 152",
           "math 151",
@@ -548,12 +548,12 @@
           "math 366",
           "common exams"
         ],
-        "share": 12.2
+        "share": 12.6
       },
       {
         "id": "programs",
         "label": "Majors, minors, programs",
-        "count": 211,
+        "count": 201,
         "topTerms": [
           "zoology",
           "minor",
@@ -561,7 +561,7 @@
           "public health",
           "phd"
         ],
-        "share": 5.9
+        "share": 5.7
       },
       {
         "id": "advising",
@@ -571,15 +571,15 @@
           "advising",
           "readmission",
           "advisor",
-          "force request",
-          "advisors"
+          "advisors",
+          "force request"
         ],
-        "share": 5.2
+        "share": 5.3
       },
       {
         "id": "cost",
         "label": "Cost, aid, scholarships",
-        "count": 105,
+        "count": 104,
         "topTerms": [
           "scholarships",
           "scholarship",
@@ -592,7 +592,7 @@
       {
         "id": "admissions",
         "label": "Admissions and applying",
-        "count": 65,
+        "count": 66,
         "topTerms": [
           "apply",
           "admissions",
@@ -600,12 +600,12 @@
           "toefl",
           "fafsa deadline"
         ],
-        "share": 1.8
+        "share": 1.9
       },
       {
         "id": "careers",
         "label": "Careers, jobs, internships",
-        "count": 35,
+        "count": 33,
         "topTerms": [
           "jobs",
           "internship",
@@ -613,31 +613,31 @@
           "career",
           "careers"
         ],
-        "share": 1
+        "share": 0.9
       },
       {
         "id": "research",
         "label": "Research",
-        "count": 24,
+        "count": 22,
         "topTerms": [
           "bridges lab",
           "chemistry learning lab",
           "arts 111 drawing i credits 3. 2 lecture hours. 4 lab hours. (arts 1316) drawing i. principles of com",
-          "center of digital humanities research",
-          "coupled minds lab"
+          "coupled minds lab",
+          "makeup lab"
         ],
-        "share": 0.7
+        "share": 0.6
       },
       {
         "id": "honors",
         "label": "Dean's list and honors",
-        "count": 16,
+        "count": 14,
         "topTerms": [
           "honors",
           "deans list",
           "awards",
-          "biogsa travel award",
-          "dean's list fall 2021"
+          "dean's list fall 2021",
+          "arts and sciences awards"
         ],
         "share": 0.4
       }
@@ -645,11 +645,11 @@
     "topTerms": [
       {
         "term": "math 152",
-        "count": 132
+        "count": 133
       },
       {
         "term": "math 151",
-        "count": 111
+        "count": 110
       },
       {
         "term": "search",
@@ -669,7 +669,7 @@
       },
       {
         "term": "readmission",
-        "count": 26
+        "count": 25
       },
       {
         "term": "scholarships",
@@ -677,7 +677,7 @@
       },
       {
         "term": "study abroad",
-        "count": 17
+        "count": 16
       },
       {
         "term": "apply",
@@ -692,19 +692,19 @@
         "count": 13
       },
       {
+        "term": "common exams",
+        "count": 13
+      },
+      {
+        "term": "psychology",
+        "count": 13
+      },
+      {
         "term": "tuition",
         "count": 13
       },
       {
         "term": "2023",
-        "count": 12
-      },
-      {
-        "term": "common exams",
-        "count": 12
-      },
-      {
-        "term": "psychology",
         "count": 12
       },
       {
@@ -720,7 +720,7 @@
         "count": 11
       },
       {
-        "term": "minor",
+        "term": "advisors",
         "count": 11
       }
     ]
@@ -908,33 +908,33 @@
     }
   ],
   "studentQuestionsAI": {
-    "headline": "1.4 million visits this fall; course content dominates search, career content lags",
-    "summary": "Between September 7 and December 6, 2026, the COAS site drew 1,379,275 visits, with roughly 1,069,636 of those coming from first-time visitors. On-site searches show students are largely looking for specific courses and academic programs, while careers, research, and graduate topics together account for a small share of search activity.",
+    "headline": "Courses dominate site searches; careers and research content gaps remain visible.",
+    "summary": "Between September 9 and December 8, 2026, the COAS site drew 1,405,529 visits, with roughly 1,094,435 of those coming from first-time visitors. Among people who used the site's internal search, courses and exams claimed the largest share at 13.6 percent, while careers, jobs, and internships drew only 1.3 percent and research drew 0.8 percent?suggesting those pages may not yet be answering questions well enough to generate search traffic.",
     "questions": [
       {
         "n": 1,
-        "insight": "Careers, jobs, and internships made up only 1.4% of on-site searches, suggesting students are not yet finding?or expecting to find?career outcomes here; that changes once departments supply graduate placement and employer data for COAS to publish."
+        "insight": "Careers and internships accounted for only 1.3 percent of internal searches, which likely reflects thin content rather than low student interest?departments supplying career outcomes data would give these pages something concrete to surface."
       },
       {
         "n": 2,
-        "insight": "Majors, minors, and programs drew 5.5% of on-site searches, the second-largest topic, with public health, zoology, and neuroscience among the most searched terms?a signal that program discovery pages are already in demand."
+        "insight": "Majors, minors, and programs drew 5.4 percent of internal searches, with public health, zoology, and neuroscience as the most-typed terms, pointing to specific programs where prospective students want more information."
       },
       {
         "n": 3,
-        "insight": "Advising and course permissions accounted for 4.9% of on-site searches, with 'readmission' and 'force request' appearing alongside basic advising terms, pointing to appetite for clearer step-by-step guidance on those processes."
+        "insight": "Advising and course permissions accounted for 4.7 percent of internal searches, with 'readmission' appearing alongside standard advising terms, suggesting students also need clearer guidance on returning to the college."
       },
       {
         "n": 4,
-        "insight": "Research represented only 0.8% of on-site searches, though terms like 'REU' and 'personal statement' suggest the students who do search are actively pursuing opportunities, not just browsing."
+        "insight": "Research drew only 0.8 percent of internal searches despite terms like 'REU' and 'personal statement' appearing, indicating students who do look are thinking about formal programs and applications, not just general exploration."
       },
       {
         "n": 5,
-        "insight": "Graduate-related terms appeared within the cost and admissions search clusters?'funding,' 'deadline,' and 'TOEFL'?rather than in a distinct graduate category, indicating prospective graduate students are searching but not landing on pages built for them."
+        "insight": "The funding and admissions topics that graduate students care about most appeared under 'Cost, aid, scholarships' at 2.7 percent and 'Admissions and applying' at 1.4 percent, with 'apply travel funds' and 'deadline' among the typed terms?graduate funding details and application deadlines from departments would directly address these searches."
       }
     ],
-    "ask": "The single most useful step departments can take now is to share graduate funding details, application deadlines, and the career or graduate-school outcomes of recent alumni so the web team has the content needed to answer the questions prospective students are already searching for.",
-    "generatedAt": "2026-12-06T13:15:32.375Z",
+    "ask": "The most useful next step is for departments to submit graduate program funding details, application deadlines, and career outcomes for their graduates, so the web team has specific content to build pages that answer the questions students are already searching for.",
+    "generatedAt": "2026-12-08T13:15:25.691Z",
     "model": "claude-sonnet-4-6",
-    "basedOn": "Sep 7, 2026 ? Dec 6, 2026"
+    "basedOn": "Sep 9, 2026 ? Dec 8, 2026"
   }
 }
